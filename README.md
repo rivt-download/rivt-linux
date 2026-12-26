@@ -1,2 +1,2 @@
 # rivt-linux
-rivt program for linux
+rivt distribution for linux
